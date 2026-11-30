@@ -1,0 +1,49 @@
+source_label,country,region,kind
+Brunei,Brunei,Brunei,market
+Indonesia,Indonesia,Indonesia,market
+Singapore,Singapore,Singapore,market
+China,China,China,market
+Philippines,Philippines,Other Southeast Asia,market
+Thailand,Thailand,Other Southeast Asia,market
+Vietnam,Vietnam,Other Southeast Asia,market
+Hong Kong,Hong Kong,Other East Asia,market
+Hong Kong SAR,Hong Kong,Other East Asia,market
+Japan,Japan,Other East Asia,market
+Taiwan,Taiwan,Other East Asia,market
+South Korea,South Korea,Other East Asia,market
+India,India,South Asia,market
+Bangladesh,Bangladesh,South Asia,market
+Pakistan,Pakistan,South Asia,market
+Sri Lanka,Sri Lanka,South Asia,market
+Australia,Australia,Oceania,market
+N. Zealand,New Zealand,Oceania,market
+New Zealand,New Zealand,Oceania,market
+U. Kingdom,United Kingdom,Europe,market
+United Kingdom,United Kingdom,Europe,market
+France,France,Europe,market
+Germany,Germany,Europe,market
+Russia,Russia,Europe,market
+Nor/Swe/Den/Fin,Scandinavia,Europe,group
+Scandinavia Region,Scandinavia,Europe,group
+Belg/Lux/Net,Benelux,Europe,group
+Benelux Region,Benelux,Europe,group
+Europe,Other Europe,Europe,group
+Others - Europe,Other Europe,Europe,group
+USA,United States,Americas,market
+U.S.A.,United States,Americas,market
+Canada,Canada,Americas,market
+Latin America,Latin America,Americas,group
+Arabs,Arabs (legacy category),Rest of world,group
+Middle East,Middle East,Rest of world,group
+Others,Other international,Rest of world,group
+OTHERS,Other international,Rest of world,group
+Pen. M'sia,Peninsular Malaysia,Domestic,domestic
+Semenanjung,Peninsular Malaysia,Domestic,domestic
+Peninsula,Peninsular Malaysia,Domestic,domestic
+Sabah,Sabah,Domestic,domestic
+T. Foreigner,International,All arrivals,total
+Total International,International,All arrivals,total
+T. Domestic,Domestic,All arrivals,total
+Total Malaysian,Domestic,All arrivals,total
+Grand Total,All arrivals,All arrivals,total
+TOTAL,All arrivals,All arrivals,total

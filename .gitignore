@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.work/
+node_modules/
+data/raw/*.pdf
+data/processed/*.sqlite
+data/processed/*.sqlite.tmp
+*.inspect.ndjson
+**/.pbi/
+~$*.xlsx
+*.pyc
