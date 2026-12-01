@@ -22,7 +22,7 @@ Plan December staffing around the statewide peak, and use July–August for Chin
 
 ## Run locally
 
-Use Python 3.12. The dashboard starts from the tracked SQL exports.
+Use Python 3.12 or 3.14. The dashboard starts from the tracked SQL exports.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -60,4 +60,4 @@ flowchart LR
 
 To extract the official report tables again, install `requirements-etl.txt` and run `python scripts/acquire.py --fetch`. For a newer release, replace the relevant year’s entry in `data/sources.json` with the latest cumulative report. Use `YYYY-MM` for a partial year and `YYYY` for a complete year. Review new market labels, run the build, inspect the reconciliation, and update the dated verification anchors and dashboard snapshots.
 
-For Streamlit Community Cloud, select this repository, its default branch and `app.py` as the entry point. Use Python 3.12. The app reads the tracked CSVs at startup. [Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+For Streamlit Community Cloud, select this repository, its default branch and `app.py` as the entry point. Use Python 3.14 to match the hosted dashboard. The app reads the tracked CSVs at startup. [Streamlit deployment guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
