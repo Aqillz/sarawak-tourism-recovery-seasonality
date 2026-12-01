@@ -15,6 +15,7 @@ Plan December staffing around the statewide peak, and use July–August for Chin
 
 ## Dashboards
 
+- [Live interactive dashboard](https://sarawak-tourism-recovery.streamlit.app/) on Streamlit Community Cloud.
 - [Excel dashboard](outputs/sarawak-tourism/Sarawak%20Tourism%20Dashboard.xlsx) with three analysis tabs, editable charts and the source figures used in the workbook.
 - [Dashboard PDF](outputs/sarawak-tourism/Sarawak%20Tourism%20Dashboard.pdf) for a quick review.
 - [60-second dashboard walkthrough](outputs/sarawak-tourism/Sarawak%20Tourism%20Walkthrough.gif) covering the overview, market comparisons and heatmap.
